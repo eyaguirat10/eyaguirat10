@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Eya Guirat. I take AI beyond the notebook. Behind the text, the interfaces of my projects scroll by.">
+<img src="assets/banner.svg" width="100%" alt="Eya Guirat. AI beyond the notebook. Beside the text, the interfaces of six projects appear in turn.">
 
 I'm a final-year engineering student in AI and data science at ESPRIT. I work on the whole path of an AI project: the data, the model, the API, and the interface someone will use.
 

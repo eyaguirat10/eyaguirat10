@@ -1,78 +1,114 @@
-<img src="assets/banner.svg" width="100%" alt="Eya Guirat. AI beyond the notebook. Beside the text, the interfaces of six projects appear in turn.">
+<img src="assets/header.svg" width="100%" alt="Eya Guirat. I take AI beyond the notebook. Beside the text, the interfaces of my projects scroll by.">
 
-I'm a final-year engineering student in AI and data science at ESPRIT. I work on the whole path of an AI project: the data, the model, the API, and the interface someone will use.
+I'm Eya, a final-year engineering student in AI and data science at ESPRIT. I work on the whole path of an AI project: the data, the model, the API, and the interface someone will use.
+
+Since July 2026 I've been at Orange Digital Center, working on Smart CapEx.
 
 **I'm looking for a 6-month end-of-studies internship (PFE) starting in February 2027.**
 
-[LinkedIn](https://www.linkedin.com/in/eya-guirat) &nbsp;&nbsp; [guirateya8@gmail.com](mailto:guirateya8@gmail.com)
+<p>
+<a href="https://www.linkedin.com/in/eya-guirat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="113"></picture></a>
+<a href="mailto:guirateya8@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="guirateya8@gmail.com" width="216"></picture></a>
+</p>
 
 ## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/eyaguirat10/AI_Agent_BCT"><img src="assets/projects/bct.jpg" width="100%" alt="BCT AI Agent: a question, its answer and the source document"></a>
+<img src="assets/projects/capex.jpg" alt="Smart CapEx" width="100%">
+<h3>Smart CapEx</h3>
+<p>Helps a telecom operator plan where and when to invest in its network, and explains why. Forecasting, optimization, maps and explainable AI.</p>
+<p><b>1st, Orange Summer Challenge 2026</b><br>The code is confidential.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/eyaguirat10/AI_Agent_BCT"><img src="assets/projects/bct.jpg" alt="BCT AI Agent" width="100%"></a>
 <h3><a href="https://github.com/eyaguirat10/AI_Agent_BCT">BCT AI Agent</a></h3>
-Ask about the rules of the Central Bank of Tunisia in French or Arabic, and get an answer with the document and page it comes from.<br><br>
-<sub>Llama 3, Haystack, Elasticsearch, FastAPI, Vue</sub>
+<p>Ask about the rules of the Central Bank of Tunisia in French or Arabic, and get an answer with the document and page it comes from.</p>
+<p><sub>Llama 3, Haystack, Elasticsearch, FastAPI, Vue</sub></p>
+<p><b>Internship at MTD Groups</b><br><a href="https://github.com/eyaguirat10/AI_Agent_BCT">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="https://github.com/eyaguirat10/finova-multi-agent-bi"><img src="assets/projects/finova.jpg" width="100%" alt="FinOVA: overview of financial inclusion in Tunisia"></a>
+<a href="https://github.com/eyaguirat10/finova-multi-agent-bi"><img src="assets/projects/finova.jpg" alt="FinOVA" width="100%"></a>
 <h3><a href="https://github.com/eyaguirat10/finova-multi-agent-bi">FinOVA</a></h3>
-Agents turn World Bank and IMF data into a dashboard on financial inclusion, where every figure is checked and explained.<br><br>
-<sub>LangGraph, DuckDB, FastAPI, React, TypeScript</sub>
+<p>Agents turn World Bank and IMF data into a dashboard on financial inclusion, where every figure is checked and explained.</p>
+<p><sub>LangGraph, DuckDB, FastAPI, React, TypeScript</sub></p>
+<p><b>Data science project at ESPRIT, 2026</b><br><a href="https://github.com/eyaguirat10/finova-multi-agent-bi">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<a href="https://github.com/eyaguirat10/ESPRIT-PI-4DS10-25-26-Co_Win"><img src="assets/projects/avalive.jpg" width="100%" alt="AVALIVE: the supervision page"></a>
+<a href="https://github.com/eyaguirat10/ESPRIT-PI-4DS10-25-26-Co_Win"><img src="assets/projects/avalive.jpg" alt="AVALIVE" width="100%"></a>
 <h3><a href="https://github.com/eyaguirat10/ESPRIT-PI-4DS10-25-26-Co_Win">AVALIVE</a></h3>
-Medical representatives practice a visit with a talking avatar, get an evaluation, and plan their route for the day.<br><br>
-<sub>Llama 3.1, Whisper, MuseTalk, MediaPipe, FastAPI, React</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/eyaguirat10/EspritMaratech2026-Pipop"><img src="assets/projects/omnia.jpg" width="100%" alt="Omnia: map of the families to help"></a>
-<h3><a href="https://github.com/eyaguirat10/EspritMaratech2026-Pipop">Omnia</a></h3>
-A charity sees which families need help first, plans the visits, and keeps track of the aid given.<br><br>
-<sub>Vue, NestJS, PostgreSQL, FastAPI, EasyOCR, VGG-Face</sub>
+<p>Medical representatives practice a visit with a talking avatar, get an evaluation, and plan their route for the day.</p>
+<p><sub>Llama 3.1, Whisper, MuseTalk, MediaPipe, FastAPI, React</sub></p>
+<p><b>4th-year engineering project at ESPRIT</b><br><a href="https://github.com/eyaguirat10/ESPRIT-PI-4DS10-25-26-Co_Win">Code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/eyaguirat10/CoWin-Breast-Cancer-Detection"><img src="assets/projects/wewomen.jpg" width="100%" alt="WeWomen: the doctor dashboard"></a>
-<h3><a href="https://github.com/eyaguirat10/CoWin-Breast-Cancer-Detection">WeWomen</a></h3>
-Breast cancer decision support: tumour classification and risk profiles for doctors, recommendations in plain words for patients.<br><br>
-<sub>XGBoost, scikit-learn, TensorFlow, SHAP, FastAPI</sub>
+<a href="https://github.com/eyaguirat10/EspritMaratech2026-Pipop"><img src="assets/projects/omnia.jpg" alt="Omnia" width="100%"></a>
+<h3><a href="https://github.com/eyaguirat10/EspritMaratech2026-Pipop">Omnia</a></h3>
+<p>A charity sees which families need help first, plans the visits, and keeps track of the aid given.</p>
+<p><sub>Vue, NestJS, PostgreSQL, FastAPI, EasyOCR, VGG-Face</sub></p>
+<p><b>Esprit Maratech 2026</b><br><a href="https://github.com/eyaguirat10/EspritMaratech2026-Pipop">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/eyaguirat10/Selecao-AI-Camera-Challenge"><img src="assets/projects/counter.jpg" width="100%" alt="Counter monitor: a client followed at a shop counter"></a>
-<h3><a href="https://github.com/eyaguirat10/Selecao-AI-Camera-Challenge">Counter monitor</a></h3>
-A camera follows clients at a service counter and estimates their satisfaction from posture, face and waiting time.<br><br>
-<sub>YOLOv8, MediaPipe, OpenCV, PyTorch</sub>
+<a href="https://github.com/eyaguirat10/CoWin-Breast-Cancer-Detection"><img src="assets/projects/wewomen.jpg" alt="WeWomen" width="100%"></a>
+<h3><a href="https://github.com/eyaguirat10/CoWin-Breast-Cancer-Detection">WeWomen</a></h3>
+<p>Breast cancer decision support: tumour classification and risk profiles for doctors, recommendations in plain words for patients.</p>
+<p><sub>XGBoost, scikit-learn, TensorFlow, SHAP, FastAPI</sub></p>
+<p><b>Machine learning project at ESPRIT</b><br><a href="https://github.com/eyaguirat10/CoWin-Breast-Cancer-Detection">Code</a></p>
+</td>
+</tr>
+</table>
+
+## More projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/eyaguirat10/ains-congress-research-paper"><img src="assets/projects/siren.jpg" alt="SIREN" width="100%"></a>
+<p><b><a href="https://github.com/eyaguirat10/ains-congress-research-paper">SIREN</a></b><br>Research paper on finding sensors that fail silently, without labels. Presented at AINS 4.0.</p>
+<p><sub>Multimodal AI, self-supervised learning</sub></p>
+<p><a href="https://github.com/eyaguirat10/ains-congress-research-paper/blob/main/SIREN_AINS2026.pdf">Paper</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/eyaguirat10/Selecao-AI-Camera-Challenge"><img src="assets/projects/counter.jpg" alt="Counter monitor" width="100%"></a>
+<p><b><a href="https://github.com/eyaguirat10/Selecao-AI-Camera-Challenge">Counter monitor</a></b><br>Follows clients at a service counter and estimates their satisfaction. Made for the AI Camera Challenge 2025.</p>
+<p><sub>YOLOv8, MediaPipe, OpenCV, PyTorch</sub></p>
+<p><a href="https://github.com/eyaguirat10/Selecao-AI-Camera-Challenge">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/eyaguirat10/work-hours-leave-frontend"><img src="assets/projects/hours.jpg" alt="Work hours and leave" width="100%"></a>
+<p><b><a href="https://github.com/eyaguirat10/work-hours-leave-frontend">Work hours and leave</a></b><br>Employees log their hours and ask for leave, managers follow and approve.</p>
+<p><sub>Angular, Spring Boot, MySQL, JWT</sub></p>
+<p><a href="https://github.com/eyaguirat10/work-hours-leave-frontend">Frontend</a> · <a href="https://github.com/eyaguirat10/work-hours-leave-backend">Backend</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/eyaguirat10/crisis-copilot-n8n-multimodal-rag"><img src="assets/projects/crisis.jpg" alt="Crisis copilot" width="100%"></a>
+<p><b><a href="https://github.com/eyaguirat10/crisis-copilot-n8n-multimodal-rag">Crisis copilot</a></b><br>Agents that collect disaster alerts, compare them with past events and write a short briefing.</p>
+<p><sub>n8n, Gemini, Pinecone</sub></p>
+<p><a href="https://github.com/eyaguirat10/crisis-copilot-n8n-multimodal-rag">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/eyaguirat10/DeliverTime-OrderInsight"><img src="assets/projects/delivery.jpg" alt="DeliverTime" width="100%"></a>
+<p><b><a href="https://github.com/eyaguirat10/DeliverTime-OrderInsight">DeliverTime</a></b><br>Predicts delivery times and groups orders, from 172,941 deliveries.</p>
+<p><sub>scikit-learn, pandas</sub></p>
+<p><a href="https://github.com/eyaguirat10/DeliverTime-OrderInsight">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/eyaguirat10/Restaurant-segmentation"><img src="assets/projects/restaurants.jpg" alt="Restaurant segmentation" width="100%"></a>
+<p><b><a href="https://github.com/eyaguirat10/Restaurant-segmentation">Restaurant segmentation</a></b><br>Groups restaurants by place, price and service, in a dashboard to explore.</p>
+<p><sub>scikit-learn, Streamlit</sub></p>
+<p><a href="https://github.com/eyaguirat10/Restaurant-segmentation">Code</a></p>
 </td>
 </tr>
 </table>
 
 Most of these were built in a team.
-
-### Also here
-
-<table>
-<tr><td nowrap><a href="https://github.com/eyaguirat10/ains-congress-research-paper">SIREN</a></td><td>Research paper: detecting sensors that fail silently in multimodal AI, without labels</td></tr>
-<tr><td nowrap><a href="https://github.com/eyaguirat10/work-hours-leave-frontend">Work hours and leave</a></td><td>Web platform for employees and managers, with Angular and <a href="https://github.com/eyaguirat10/work-hours-leave-backend">Spring Boot</a></td></tr>
-<tr><td nowrap><a href="https://github.com/eyaguirat10/crisis-copilot-n8n-multimodal-rag">Crisis copilot</a></td><td>Agents that follow humanitarian crises, with n8n, Gemini and Pinecone</td></tr>
-<tr><td nowrap><a href="https://github.com/eyaguirat10/DeliverTime-OrderInsight">DeliverTime</a></td><td>Delivery time prediction and order groups, from 172,941 deliveries</td></tr>
-<tr><td nowrap><a href="https://github.com/eyaguirat10/Restaurant-segmentation">Restaurant segmentation</a></td><td>Groups of restaurants to explore in a Streamlit dashboard</td></tr>
-</table>
-
-## Experience
-
-<table>
-<tr><td nowrap><b>Orange Digital Center</b></td><td>AI Specialist Intern, on Smart CapEx, a decision-support platform for telecom investment</td><td nowrap>July 2026 to now</td></tr>
-<tr><td nowrap><b>MTD Groups</b></td><td>AI and Backend Developer Intern, on the BCT AI Agent</td><td nowrap>July to August 2025</td></tr>
-<tr><td nowrap><b>FinlogiK</b></td><td>Full-Stack Developer Intern, on the work hours and leave platform</td><td nowrap>February to June 2024</td></tr>
-<tr><td nowrap><b>Infotech Consulting Services</b></td><td>Web Development Intern, on an inventory system with Laravel</td><td nowrap>July to August 2023</td></tr>
-</table>
 
 ## Awards
 
@@ -80,27 +116,50 @@ Most of these were built in a team.
 - **2nd on campus, IEEEXtreme 19.0**
 - **Top 5, ESPRIT Projects Gala 2025,** with RecyConnect
 
-## Tools
+## Experience
+
+<table>
+<tr><td nowrap><b>Orange Digital Center</b></td><td>AI Specialist Intern, on Smart CapEx</td><td nowrap>July 2026 to now</td></tr>
+<tr><td nowrap><b>MTD Groups</b></td><td>AI and Backend Developer Intern, on the BCT AI Agent</td><td nowrap>July to August 2025</td></tr>
+<tr><td nowrap><b>FinlogiK</b></td><td>Full-Stack Developer Intern, on work hours and leave</td><td nowrap>February to June 2024</td></tr>
+<tr><td nowrap><b>Infotech Consulting Services</b></td><td>Web Development Intern, on an inventory system with Laravel</td><td nowrap>July to August 2023</td></tr>
+</table>
+
+## Tools and stack
 
 <p>
-<img src="assets/tools/python.svg" height="38" alt="Python" title="Python"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/pytorch.svg" height="38" alt="PyTorch" title="PyTorch"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/tensorflow.svg" height="38" alt="TensorFlow" title="TensorFlow"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/scikitlearn.svg" height="38" alt="scikit-learn" title="scikit-learn"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/opencv.svg" height="38" alt="OpenCV" title="OpenCV"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/streamlit.svg" height="38" alt="Streamlit" title="Streamlit"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/fastapi.svg" height="38" alt="FastAPI" title="FastAPI"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/vuejs.svg" height="38" alt="Vue" title="Vue"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/angular.svg" height="38" alt="Angular" title="Angular">
+<b>AI and data</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/python-dark.svg"><img src="assets/tools/python-light.svg" alt="Python" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/pytorch-dark.svg"><img src="assets/tools/pytorch-light.svg" alt="PyTorch" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/tensorflow-dark.svg"><img src="assets/tools/tensorflow-light.svg" alt="TensorFlow" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/scikitlearn-dark.svg"><img src="assets/tools/scikitlearn-light.svg" alt="scikit-learn" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/opencv-dark.svg"><img src="assets/tools/opencv-light.svg" alt="OpenCV" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/pandas-dark.svg"><img src="assets/tools/pandas-light.svg" alt="pandas" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/streamlit-dark.svg"><img src="assets/tools/streamlit-light.svg" alt="Streamlit" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/n8n-dark.svg"><img src="assets/tools/n8n-light.svg" alt="n8n" width="136"></picture>
+<br><sub>Also Keras, XGBoost, SHAP, LIME, Haystack, LangChain, Whisper, YOLOv8, MediaPipe, Pinecone</sub>
 </p>
+
 <p>
-<img src="assets/tools/spring.svg" height="38" alt="Spring Boot" title="Spring Boot"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/nestjs.svg" height="38" alt="NestJS" title="NestJS"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/laravel.svg" height="38" alt="Laravel" title="Laravel"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/typescript.svg" height="38" alt="TypeScript" title="TypeScript"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/java.svg" height="38" alt="Java" title="Java"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/postgresql.svg" height="38" alt="PostgreSQL" title="PostgreSQL"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/mysql.svg" height="38" alt="MySQL" title="MySQL"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/elasticsearch.svg" height="38" alt="Elasticsearch" title="Elasticsearch"> &nbsp;&nbsp;&nbsp;
-<img src="assets/tools/docker.svg" height="38" alt="Docker" title="Docker">
+<b>Web and APIs</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/typescript-dark.svg"><img src="assets/tools/typescript-light.svg" alt="TypeScript" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/react-dark.svg"><img src="assets/tools/react-light.svg" alt="React" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/vuejs-dark.svg"><img src="assets/tools/vuejs-light.svg" alt="Vue" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/angular-dark.svg"><img src="assets/tools/angular-light.svg" alt="Angular" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/fastapi-dark.svg"><img src="assets/tools/fastapi-light.svg" alt="FastAPI" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/nestjs-dark.svg"><img src="assets/tools/nestjs-light.svg" alt="NestJS" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/spring-dark.svg"><img src="assets/tools/spring-light.svg" alt="Spring Boot" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/laravel-dark.svg"><img src="assets/tools/laravel-light.svg" alt="Laravel" width="136"></picture>
+<br><sub>Also Tailwind CSS, JWT, OAuth 2.0</sub>
+</p>
+
+<p>
+<b>Storage and tools</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/postgresql-dark.svg"><img src="assets/tools/postgresql-light.svg" alt="PostgreSQL" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/mysql-dark.svg"><img src="assets/tools/mysql-light.svg" alt="MySQL" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/elasticsearch-dark.svg"><img src="assets/tools/elasticsearch-light.svg" alt="Elasticsearch" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/docker-dark.svg"><img src="assets/tools/docker-light.svg" alt="Docker" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/git-dark.svg"><img src="assets/tools/git-light.svg" alt="Git" width="136"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/java-dark.svg"><img src="assets/tools/java-light.svg" alt="Java" width="136"></picture>
+<br><sub>Also PHP, SQL</sub>
 </p>

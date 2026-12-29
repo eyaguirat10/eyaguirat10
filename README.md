@@ -119,7 +119,7 @@ Most of these were built in a team.
 ## Experience
 
 <table>
-<tr><td nowrap><b>Orange Digital Center</b></td><td>AI Specialist Intern, on Smart CapEx</td><td nowrap>July 2026 to now</td></tr>
+<tr><td nowrap><b>Orange Digital Center</b></td><td>AI Specialist Intern, on Smart CapEx</td><td nowrap>July 2026 to Dec 2026</td></tr>
 <tr><td nowrap><b>MTD Groups</b></td><td>AI and Backend Developer Intern, on the BCT AI Agent</td><td nowrap>July to August 2025</td></tr>
 <tr><td nowrap><b>FinlogiK</b></td><td>Full-Stack Developer Intern, on work hours and leave</td><td nowrap>February to June 2024</td></tr>
 <tr><td nowrap><b>Infotech Consulting Services</b></td><td>Web Development Intern, on an inventory system with Laravel</td><td nowrap>July to August 2023</td></tr>

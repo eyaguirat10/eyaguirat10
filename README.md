@@ -53,26 +53,26 @@ A camera follows clients at a service counter and estimates their satisfaction f
 </tr>
 </table>
 
-Most of these were built in a team. Each repository says with whom.
+Most of these were built in a team.
 
 ### Also here
 
-| | |
-|---|---|
-| [SIREN](https://github.com/eyaguirat10/ains-congress-research-paper) | Research paper: detecting sensors that fail silently in multimodal AI, without labels |
-| [Work hours and leave](https://github.com/eyaguirat10/work-hours-leave-frontend) | Web platform for employees and managers, with Angular and [Spring Boot](https://github.com/eyaguirat10/work-hours-leave-backend) |
-| [Crisis copilot](https://github.com/eyaguirat10/crisis-copilot-n8n-multimodal-rag) | Agents that follow humanitarian crises, with n8n, Gemini and Pinecone |
-| [DeliverTime](https://github.com/eyaguirat10/DeliverTime-OrderInsight) | Delivery time prediction and order groups, from 172,941 deliveries |
-| [Restaurant segmentation](https://github.com/eyaguirat10/Restaurant-segmentation) | Groups of restaurants to explore in a Streamlit dashboard |
+<table>
+<tr><td nowrap><a href="https://github.com/eyaguirat10/ains-congress-research-paper">SIREN</a></td><td>Research paper: detecting sensors that fail silently in multimodal AI, without labels</td></tr>
+<tr><td nowrap><a href="https://github.com/eyaguirat10/work-hours-leave-frontend">Work hours and leave</a></td><td>Web platform for employees and managers, with Angular and <a href="https://github.com/eyaguirat10/work-hours-leave-backend">Spring Boot</a></td></tr>
+<tr><td nowrap><a href="https://github.com/eyaguirat10/crisis-copilot-n8n-multimodal-rag">Crisis copilot</a></td><td>Agents that follow humanitarian crises, with n8n, Gemini and Pinecone</td></tr>
+<tr><td nowrap><a href="https://github.com/eyaguirat10/DeliverTime-OrderInsight">DeliverTime</a></td><td>Delivery time prediction and order groups, from 172,941 deliveries</td></tr>
+<tr><td nowrap><a href="https://github.com/eyaguirat10/Restaurant-segmentation">Restaurant segmentation</a></td><td>Groups of restaurants to explore in a Streamlit dashboard</td></tr>
+</table>
 
 ## Experience
 
-| | | |
-|---|---|---|
-| **Orange Digital Center** | AI Specialist Intern, on Smart CapEx, a decision-support platform for telecom investment | July 2026 to now |
-| **MTD Groups** | AI and Backend Developer Intern, on the BCT AI Agent | July to August 2025 |
-| **FinlogiK** | Full-Stack Developer Intern, on the work hours and leave platform | February to June 2024 |
-| **Infotech Consulting Services** | Web Development Intern, on an inventory system with Laravel | July to August 2023 |
+<table>
+<tr><td nowrap><b>Orange Digital Center</b></td><td>AI Specialist Intern, on Smart CapEx, a decision-support platform for telecom investment</td><td nowrap>July 2026 to now</td></tr>
+<tr><td nowrap><b>MTD Groups</b></td><td>AI and Backend Developer Intern, on the BCT AI Agent</td><td nowrap>July to August 2025</td></tr>
+<tr><td nowrap><b>FinlogiK</b></td><td>Full-Stack Developer Intern, on the work hours and leave platform</td><td nowrap>February to June 2024</td></tr>
+<tr><td nowrap><b>Infotech Consulting Services</b></td><td>Web Development Intern, on an inventory system with Laravel</td><td nowrap>July to August 2023</td></tr>
+</table>
 
 ## Awards
 
@@ -82,8 +82,25 @@ Most of these were built in a team. Each repository says with whom.
 
 ## Tools
 
-| | |
-|---|---|
-| AI and data | <img src="assets/tools/python.svg" height="34" alt="Python" title="Python"> &nbsp; <img src="assets/tools/pytorch.svg" height="34" alt="PyTorch" title="PyTorch"> &nbsp; <img src="assets/tools/tensorflow.svg" height="34" alt="TensorFlow" title="TensorFlow"> &nbsp; <img src="assets/tools/scikitlearn.svg" height="34" alt="scikit-learn" title="scikit-learn"> &nbsp; <img src="assets/tools/opencv.svg" height="34" alt="OpenCV" title="OpenCV"> &nbsp; <img src="assets/tools/streamlit.svg" height="34" alt="Streamlit" title="Streamlit"> |
-| Web and APIs | <img src="assets/tools/fastapi.svg" height="34" alt="FastAPI" title="FastAPI"> &nbsp; <img src="assets/tools/vuejs.svg" height="34" alt="Vue" title="Vue"> &nbsp; <img src="assets/tools/angular.svg" height="34" alt="Angular" title="Angular"> &nbsp; <img src="assets/tools/spring.svg" height="34" alt="Spring Boot" title="Spring Boot"> &nbsp; <img src="assets/tools/nestjs.svg" height="34" alt="NestJS" title="NestJS"> &nbsp; <img src="assets/tools/laravel.svg" height="34" alt="Laravel" title="Laravel"> |
-| Languages and storage | <img src="assets/tools/typescript.svg" height="34" alt="TypeScript" title="TypeScript"> &nbsp; <img src="assets/tools/java.svg" height="34" alt="Java" title="Java"> &nbsp; <img src="assets/tools/postgresql.svg" height="34" alt="PostgreSQL" title="PostgreSQL"> &nbsp; <img src="assets/tools/mysql.svg" height="34" alt="MySQL" title="MySQL"> &nbsp; <img src="assets/tools/elasticsearch.svg" height="34" alt="Elasticsearch" title="Elasticsearch"> &nbsp; <img src="assets/tools/docker.svg" height="34" alt="Docker" title="Docker"> |
+<p>
+<img src="assets/tools/python.svg" height="38" alt="Python" title="Python"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/pytorch.svg" height="38" alt="PyTorch" title="PyTorch"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/tensorflow.svg" height="38" alt="TensorFlow" title="TensorFlow"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/scikitlearn.svg" height="38" alt="scikit-learn" title="scikit-learn"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/opencv.svg" height="38" alt="OpenCV" title="OpenCV"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/streamlit.svg" height="38" alt="Streamlit" title="Streamlit"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/fastapi.svg" height="38" alt="FastAPI" title="FastAPI"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/vuejs.svg" height="38" alt="Vue" title="Vue"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/angular.svg" height="38" alt="Angular" title="Angular">
+</p>
+<p>
+<img src="assets/tools/spring.svg" height="38" alt="Spring Boot" title="Spring Boot"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/nestjs.svg" height="38" alt="NestJS" title="NestJS"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/laravel.svg" height="38" alt="Laravel" title="Laravel"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/typescript.svg" height="38" alt="TypeScript" title="TypeScript"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/java.svg" height="38" alt="Java" title="Java"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/postgresql.svg" height="38" alt="PostgreSQL" title="PostgreSQL"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/mysql.svg" height="38" alt="MySQL" title="MySQL"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/elasticsearch.svg" height="38" alt="Elasticsearch" title="Elasticsearch"> &nbsp;&nbsp;&nbsp;
+<img src="assets/tools/docker.svg" height="38" alt="Docker" title="Docker">
+</p>

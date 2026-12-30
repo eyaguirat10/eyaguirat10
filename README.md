@@ -40,7 +40,7 @@ Since July 2026 I've been at Orange Digital Center, working on Smart CapEx.
 <td width="50%" valign="top">
 <a href="https://github.com/eyaguirat10/ESPRIT-PI-4DS10-25-26-Co_Win"><img src="assets/projects/avalive.jpg" alt="AVALIVE" width="100%"></a>
 <h3><a href="https://github.com/eyaguirat10/ESPRIT-PI-4DS10-25-26-Co_Win">AVALIVE</a></h3>
-<p>Medical representatives practice a visit with a talking avatar, get an evaluation, and plan their route for the day.</p>
+<p>For medical representatives: analyses their training with a talking avatar, helps present the products better, recommends products, and schedules the visits.</p>
 <p><sub>Llama 3.1, Whisper, MuseTalk, MediaPipe, FastAPI, React</sub></p>
 <p><b>4th-year engineering project at ESPRIT</b><br><a href="https://github.com/eyaguirat10/ESPRIT-PI-4DS10-25-26-Co_Win">Code</a></p>
 </td>

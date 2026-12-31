@@ -7,6 +7,7 @@ Since July 2026 I've been at Orange Digital Center, working on Smart CapEx.
 **I'm looking for a 6-month end-of-studies internship (PFE) starting in February 2027.**
 
 <p>
+<a href="https://eyaguirat.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" alt="My portfolio, eyaguirat.me" width="146"></picture></a>
 <a href="https://www.linkedin.com/in/eya-guirat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="113"></picture></a>
 <a href="mailto:guirateya8@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="guirateya8@gmail.com" width="216"></picture></a>
 </p>
